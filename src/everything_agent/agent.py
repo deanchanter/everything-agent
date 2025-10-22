@@ -159,7 +159,6 @@ async def handle_mcp_content(item, tool_name: str):
         ],
         framework="BeeAI",
         source_code_url="https://github.com/deanchanter/everything-agent",
-        container_image_url="ghcr.io/deanchanter/everything-agent/my-agent",
         author=AgentDetailContributor(
             name="Dean Chanter",
             email="dean.chanter@ibm.com",
