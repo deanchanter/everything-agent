@@ -20,7 +20,7 @@ from beeai_framework.agents.types import AgentExecutionConfig
 from beeai_framework.backend.types import ChatModelParameters
 from beeai_framework.tools.mcp import MCPTool
 from beeai_framework.tools.think import ThinkTool
-from beeai_sdk.a2a.extensions import (
+from agentstack_sdk.a2a.extensions import (
     AgentDetail,
     AgentDetailTool,
     AgentDetailContributor,
@@ -29,10 +29,10 @@ from beeai_sdk.a2a.extensions import (
     TrajectoryExtensionServer,
     TrajectoryExtensionSpec,
 )
-from beeai_sdk.a2a.types import AgentMessage
-from beeai_sdk.platform.file import File
-from beeai_sdk.server import Server
-from beeai_sdk.server.agent import AgentSkill
+from agentstack_sdk.a2a.types import AgentMessage
+from agentstack_sdk.platform.file import File
+from agentstack_sdk.server import Server
+from agentstack_sdk.server.agent import AgentSkill
 
 load_dotenv()
 logging.basicConfig(level=logging.INFO)
